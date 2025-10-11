@@ -32,14 +32,12 @@ int main()
     cout << "Enter a number you want to insert at index " << index << " : ";
     cin >> number;
 
-    ++using_size;
+    // ++using_size;
 
     for (int i = using_size; i >= index; i--)
     {
         arr[i] = arr[i - 1];
-    }
-    
-
+    }    
     arr[index] = number;
 
     cout << "Updated array!" << endl;
