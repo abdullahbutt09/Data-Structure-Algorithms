@@ -1,11 +1,18 @@
-👋 Hi, I’m Abdullah Butt.
+# Data Structure & Algorithms 🚀
 
-👀 I’m interested in coding.
+A collection of **C++ implementations** for common **data structures** and **algorithms** — built for learning, practice, and interview preparation.
 
-🌱 I’m currently learning C++ and javascript.
+## 📁 Includes
+- Arrays, Linked Lists, Stacks, Queues  
+- Trees, Graphs, Sorting, Searching  
+- Time Complexity & LeetCode Problems  
+- University Practice Codes  
 
-💞️ I’m looking to collaborate with different types of coders to enhance my knowledge and logic.
+## 🤝 Contribute
+If you find this repository helpful, **kindly fork** it and ⭐ **star** it to support!  
+You’re also welcome to **contribute** by adding new algorithms or improving existing ones.
 
-🤓 Any coding question or problem to solve drop me a mail on: codewithbug@gmail.com i will try my best to respond ASAP. Good luck to all coders.
-
-⚡ Quote: "Mitakes are proof you are trying".
+## 👤 Author
+**Abdullah Butt**  
+📧 abdullahbutt.devx@gmail.com  
+> “Keep learning. Keep building.”
