@@ -32,7 +32,7 @@ int main()
     cout << "Enter a number you want to insert at index " << index << " : ";
     cin >> number;
 
-    // ++using_size;
+    // ++using_size; just using it for iterating easily on the array
 
     for (int i = using_size; i >= index; i--)
     {
