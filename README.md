@@ -16,7 +16,6 @@ A growing collection of **C++ implementations** of core data structures, algorit
   - [2. Compile & run any file](#2-compile--run-any-file)
 - [How to Navigate This Repo](#-how-to-navigate-this-repo)
 - [Contributing](#-contributing)
-- [Author](#-author)
 
 ---
 
@@ -163,12 +162,3 @@ If you find this repository helpful:
 - ⭐ **Star** it to show support.
 - 🍴 **Fork** it and add your own solutions or improvements.
 - 📬 Open a pull request if you'd like to contribute a new algorithm, fix a bug, or improve an existing implementation.
-
----
-
-## 👤 Author
-
-**Abdullah Butt**
-📧 abdullahbutt.devx@gmail.com
-
-> "Keep learning. Keep building."
