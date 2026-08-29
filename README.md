@@ -17,7 +17,6 @@ A growing collection of **C++ implementations** of core data structures, algorit
 - [How to Navigate This Repo](#-how-to-navigate-this-repo)
 - [Contributing](#-contributing)
 - [Author](#-author)
-- [License](#-license)
 
 ---
 
