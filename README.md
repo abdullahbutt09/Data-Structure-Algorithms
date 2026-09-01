@@ -54,7 +54,7 @@ Data-Structure-Algorithms/
 ├── Algorithms-Examples/               # Fibonacci, factorial, powers of two
 ├── Heap-Memory/                       # Dynamic memory allocation demos
 ├── Time-Complexity/                   # Loop & recursion complexity examples
-├── Overflows/                    # Overflows problems & solutions
+├── Overflows/                         # Overflows problems & solutions
 ├── Operations-On-Arrays/              # Array insertion/deletion/search/etc.
 ├── Sorting-Algorithms-For-Array/      # Bubble sort, insertion sort
 │
