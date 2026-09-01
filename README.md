@@ -39,7 +39,7 @@ This repository is a personal reference and practice log for **Data Structures a
 | **Time Complexity** | Practical demonstrations of loop-based and recursive time complexity |
 | **Heap Memory** | Dynamic memory allocation examples in C++ |
 | **Algorithm Examples** | Fibonacci series, recursive factorial, powers of two |
-| **LeetCode Problems** | Solutions to selected LeetCode-style problems, including integer overflow examples/fixes |
+| **Overflows** | Includes integer overflow examples/solutions |
 | **University Codes (Manual)** | A dedicated set of BST, circular list, doubly list, and queue solutions organized to match university coursework/assignments |
 
 ---
@@ -54,7 +54,7 @@ Data-Structure-Algorithms/
 ├── Algorithms-Examples/               # Fibonacci, factorial, powers of two
 ├── Heap-Memory/                       # Dynamic memory allocation demos
 ├── Time-Complexity/                   # Loop & recursion complexity examples
-├── Leet-Code-Problems/                # LeetCode-style problems & solutions
+├── Overflows/                    # Overflows problems & solutions
 │
 ├── Operations-On-Arrays/              # Array insertion/deletion/search/etc.
 ├── Sorting-Algorithms-For-Array/      # Bubble sort, insertion sort
